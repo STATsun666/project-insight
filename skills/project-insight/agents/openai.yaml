@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Insight · 项目洞见"
+  short_description: "按主题查阅和维护项目报告，核实新决定、可复用的方法与适用边界"
+  default_prompt: "用 $project-insight 核对原件与新增决定，在原报告中更新有实质变化的结论和做法，保留手写内容。"
